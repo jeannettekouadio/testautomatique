@@ -1,0 +1,23 @@
+package projetselenium;
+
+import java.time.Duration;
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import io.github.bonigarcia.wdm.WebDriverManager;
+
+public class projet1 {
+	
+	public static void main(String[] args) {
+		//System.setProperty("webdriver.chrome.driver", "./drivers/chromedriver.exe");
+		WebDriverManager.chromedriver().setup();
+		
+		WebDriver driver = new ChromeDriver();
+		driver.get("https://pos1-demo-prosuma.retail.groupe-asten.fr");
+		driver.getTitle();
+		
+		//driver.close();
+		//driver.get("https://www.opera.com/download");
+		//driver.findElement(By.cssSelector(null));
+	}
+}

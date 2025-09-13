@@ -1,0 +1,17 @@
+package projetselenium;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class projet1 {
+	
+	public static void main(String[] args) {
+		System.setProperty("webdriver.chrome.driver", "./drivers/chromedriver.exe");
+		
+		WebDriver driver = new ChromeDriver();
+		driver.get("https://pos1-demo-prosuma.retail.groupe-asten.fr");
+		
+		//driver.close();
+		driver.get("https://www.opera.com/download");
+	}
+}
